@@ -1,0 +1,104 @@
+# Git ignore for DataForge project
+
+# ─── Environment Variables ────────────────────────────────────────────
+.env
+.env.local
+.env*.local
+!.env.example
+
+# ─── Python ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ─── Testing ───────────────────────────────────────────────────────────
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+.hypothesis/
+
+# ─── Node/Frontend ─────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+*.local
+.env
+.env.*.local
+
+# ─── IDEs ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-workspace
+*.sublime-project
+
+# ─── OS ────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+.env.*.swp
+.vim*
+*.iml
+
+# ─── Project Specific ──────────────────────────────────────────────────
+uploads/
+*.csv
+!sample_data/*.csv
+demo_data/
+.cache/
+temp/
+tmp/
+
+# ─── Database ──────────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+migrations/versions/*.py
+
+# ─── Logs ──────────────────────────────────────────────────────────────
+*.log
+logs/
+celery_beat_schedule
+
+# ─── Docker ────────────────────────────────────────────────────────────
+docker-compose.override.yml
+
+# ─── Build Output ──────────────────────────────────────────────────────
+build/
+dist/
+.next/
+.nuxt/
